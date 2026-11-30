@@ -47,6 +47,16 @@ sudo crontab -e で　
 @reboot sleep 10 && /usr/local/bin/pigpiod -t 0 -l
 を追加してください。
 
+sudoers設定ファイルにNode-REDを登録する
+sudo visudo -f /etc/sudoers.d/node-red
+次の2行を追加
+pi ALL=(ALL) NOPASSWD: /usr/bin/node-red
+pi ALL=(ALL) NOPASSWD: /usr/bin/node-red-pi
+保存して終了します。
+ファイルのアクセス権を設定
+sudo chmod 0440 /etc/sudoers.d/node-red
+
+
 
 再起動し、
 パソコンのブラウザで「http://ipアドレス:1880/ui」として、センサー基板を制御してくみてください。
