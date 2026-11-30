@@ -51,15 +51,16 @@ pythonだけで動作させたい場合は　cronの内容をpigpiod以外コメ
 2025/01/02 bookworm以降での使用では https://github.com/momorara/MultiSensorPi3_V5 を参照ください。<br>
 2025/01/16 bullseye 11.11 , Node-RED v4.0.8 , Node.js v20.18.1で動作確認、資料を整理しました。<br>
 2026/11/20 bookworm 12.14 32bit , Node-RED v5.0.10 , Node.js v22.15.0 Npm 10.9.2で動作確認、資料を整理しました。<br>
-2026/11/20 Trixie 13.7 64bit , Node-RED v5.0.10 , Node.js v22.23.5 Npm 10.9.9で動作確認、資料を整理しました。
- システムやNode-REDが重くなってきたので、ラズパイZero2W,3B以降を推奨します。
+2026/11/20 Trixie 13.7 64bit , Node-RED v5.0.10 , Node.js v22.23.5 Npm 10.9.9で動作確認、資料を整理しました。<br>
+ システムやNode-REDが重くなってきたので、ラズパイZero2W,3B以降を推奨します。<br>
+2026/11/30 Trixie 13.8 64bit で動作確認しました。(on update)<br>
 
  <br>
 <h4><<ライセンス>></h4>
-使用しているライブラリについては、ライブラリ制作者のライセンス規定を参照ください。
-オリジナル部分については、オープソースとさせていただきます。
-Released under the MIT license です。
-プログラム自体はサンプルプログラムです。
+使用しているライブラリについては、ライブラリ制作者のライセンス規定を参照ください。<br>
+オリジナル部分については、オープソースとさせていただきます。<br>
+Released under the MIT license です。<br>
+プログラム自体はサンプルプログラムです。<br>
 
 <h4><<アップデート>></h4>
 2023/9/14 MultiSensorPi3を使う上で失敗しそうな点をまとめました。<br>
