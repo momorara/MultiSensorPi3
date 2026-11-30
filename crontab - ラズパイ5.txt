@@ -1,11 +1,7 @@
-
-
-# node-redを常駐させる 
-@reboot node-red-pi --max-old-space-size=256
-
+#@reboot node-red-pi --max-old-space-size=256
+@reboot sleep 20 && /usr/bin/node-red-pi --max-old-space-size=256
 
 @reboot sleep 22 && python3 /home/pi/sensorHAT/LED_on_off.py   >LED_on_off_log.txt 2>&1
-
 
 @reboot sleep 24 &&  python3 /home/pi/sensorHAT/iR_code_rp5.py   >iR_code_rp5_log.txt 2>&1
 
